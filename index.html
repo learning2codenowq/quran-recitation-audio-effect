@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quran Recitation - Masjid Audio Effect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕌 Quran Recitation</h1>
+            <p class="subtitle">Recite with masjid reverb effect</p>
+        </header>
+
+        <main>
+            <div class="audio-controls">
+    <button id="startBtn" class="btn btn-primary">
+        <span class="btn-icon">🎤</span>
+        Start Reciting
+    </button>
+    <button id="stopBtn" class="btn btn-secondary" disabled>
+        <span class="btn-icon">⏹</span>
+        Stop
+    </button>
+</div>
+
+<div class="effect-toggle">
+    <button id="toggleEffectBtn" class="btn btn-effect" disabled>
+        <span class="btn-icon">✨</span>
+        <span id="effectStatus">Reverb: ON</span>
+    </button>
+</div>
+
+<div class="record-section">
+    <button id="recordBtn" class="btn btn-record">
+        <span class="btn-icon">⏺</span>
+        Record Recitation
+    </button>
+    <button id="stopRecordBtn" class="btn btn-secondary" disabled>
+        <span class="btn-icon">⏹</span>
+        Stop Recording
+    </button>
+    <button id="downloadBtn" class="btn btn-download" disabled>
+        <span class="btn-icon">⬇️</span>
+        Download Recording
+    </button>
+</div>
+
+<div id="countdown" class="countdown hidden">
+    <span id="countdownNumber">3</span>
+</div>
+
+            <div class="status-container">
+                <div id="status" class="status">
+                    Click "Start Reciting" to begin
+                </div>
+                <div id="recording-indicator" class="recording-indicator hidden">
+                    <span class="pulse"></span>
+                    <span>Recording...</span>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3>How it works:</h3>
+                <ol>
+                    <li>Click "Start Reciting" and allow microphone access</li>
+                    <li>Begin reciting - you'll hear your voice with reverb in real-time</li>
+                    <li>Click "Stop" when finished</li>
+                </ol>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ for the Muslim community</p>
+        </footer>
+    </div>
+
+    <script src="audio-processor.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
